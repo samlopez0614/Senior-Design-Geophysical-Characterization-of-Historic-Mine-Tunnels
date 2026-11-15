@@ -1,2 +1,8 @@
 .ipynb_checkpoints/
 .DS_Store
+# Large DEM raster
+Data/DEM_data/Onyx_Merged_025m_UTM13N.tif
+
+# Python generated files
+__pycache__/
+*.pyc

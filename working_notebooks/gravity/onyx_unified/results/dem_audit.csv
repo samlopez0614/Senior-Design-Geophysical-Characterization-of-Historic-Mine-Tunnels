@@ -1,0 +1,7 @@
+dem,crs,pixel_m,nodata,valid,total,median_gps_ellip_minus_dem_m,aligned_residual_rmse_m,aligned_residual_p95_abs_m
+Onyx_Merged_025m_UTM13N.tif,EPSG:26913,"(0.25, 0.25)",-9999.0,0,112,,,
+Onyx_Profile_Merged_DEM_UTM13N.tif,EPSG:26913,"(0.9143461928144142, 0.9143461928144142)",nan,112,112,-13.235218750000058,0.07695110301481893,0.1494034179688242
+LD26201415.tif,EPSG:6430,"(3.0, 3.0)",-9999.0,0,112,,,
+LD26231415.tif,EPSG:6430,"(3.0, 3.0)",-9999.0,0,112,,,
+LD26261421.tif,EPSG:6430,"(3.0, 3.0)",-9999.0,0,112,,,
+LD26291415.tif,EPSG:6430,"(3.0, 3.0)",-9999.0,0,112,,,
