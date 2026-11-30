@@ -95,7 +95,7 @@ def plot_em31(filename, save=False):
     return data, gps
 
 if __name__ == '__main__':
-    for file in ('molly2onyx.R31', 'mollyonyx.R31',
+    for file in ('mollyonyx.R31', 'mollyonyx2.R31',
                  'onyxsmt.R31', 'onyxtms.R31'):
         plot_em31(file, save=True)
 
