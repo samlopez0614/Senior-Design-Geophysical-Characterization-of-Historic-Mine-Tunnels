@@ -1,0 +1,220 @@
+{
+  "settings": {
+    "density_kgm3": 2670,
+    "sensor_height_m": 0.3,
+    "base_sensor_height_m": null,
+    "mapping": "candidate",
+    "tide_mode": "as_recorded",
+    "reject_flagged": false,
+    "grid1_open_late_only": false,
+    "target_mgal": 0.02
+  },
+  "dem": {
+    "crs": "EPSG:26913",
+    "pixel_m": [
+      0.9143461928144142,
+      0.9143461928144142
+    ],
+    "nodata": "nan",
+    "band_unit": null,
+    "raster_shape": [
+      1119,
+      1104
+    ],
+    "bounds": [
+      343909.0543421023,
+      4482008.155752747,
+      344918.49253896944,
+      4483031.309142507
+    ]
+  },
+  "files": {
+    "grid1": "../../../Data/Gravity_data/cg5_1/T095927.TXT",
+    "grid2": "../../../Data/Gravity_data/cg5_2/T095903.TXT",
+    "gps": "../../../Data/DGPS_data/onyx_101726.csv",
+    "dem": "../../../Data/DEM_data/Onyx_Profile_Merged_DEM_UTM13N.tif"
+  },
+  "grids": {
+    "grid1": {
+      "readings": 194,
+      "base_readings": 11,
+      "stations": 55,
+      "metadata": {
+        "CG-5 SOFTWARE VER.": "4.2",
+        "Survey name": "onyxgrid1",
+        "Instrument S/N": "40353",
+        "Client": "Default",
+        "Operator": "Default",
+        "Date": "2026/10/17",
+        "Time": "10:07:05",
+        "LONG": "106.5000000 W",
+        "LAT": "40.3000000 N",
+        "ZONE": "0",
+        "GMT DIFF.": "5.0",
+        "Gref": "0.000",
+        "Gcal1": "8053.603",
+        "TiltxS": "582.005",
+        "TiltyS": "625.703",
+        "TiltxO": "13.304",
+        "TiltyO": "10.977",
+        "Tempco": "-0.134",
+        "Drift": "-0.531",
+        "DriftTime Start": "10:30:45",
+        "DriftDate Start": "2026/10/17",
+        "Tide Correction": "NO",
+        "Cont. Tilt": "NO",
+        "Auto Rejection": "NO",
+        "Terrain Corr.": "NO",
+        "Seismic Filter": "NO",
+        "Raw Data": "NO"
+      },
+      "drift": {
+        "open_n": 5,
+        "close_n": 6,
+        "open_range_mgal": 0.03000000000020009,
+        "close_range_mgal": 0.011999999999716238,
+        "open_median_mgal": 3683.72,
+        "close_median_mgal": 3683.7195,
+        "open_time": "2026-10-17 10:48:28",
+        "close_time": "2026-10-17 16:55:10",
+        "change_mgal": -0.0004999999996471161,
+        "apparent_rate_mgal_hr": -8.181074442003536e-05
+      },
+      "gps_minus_dem_shift_m": -13.230807120802638,
+      "gps_dem_residual_rmse_m": 0.06623088157388464,
+      "gps_dem_residual_max_m": 0.1487587014685232,
+      "base_gps_minus_aligned_dem_m": -0.008766256437411357,
+      "min_sensor_clearance_m": 0.19733706553870434,
+      "approximate_net_elevation_error_at_dem_rmse_mgal": 0.01302306063061623,
+      "coverage": [
+        {
+          "nominal_halfwidth_m": 32,
+          "actual_halfwidth_x_m": 29.259078170061255,
+          "actual_halfwidth_y_m": 29.259078170061255,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 1
+        },
+        {
+          "nominal_halfwidth_m": 64,
+          "actual_halfwidth_x_m": 58.51815634012251,
+          "actual_halfwidth_y_m": 58.51815634012251,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 2
+        },
+        {
+          "nominal_halfwidth_m": 128,
+          "actual_halfwidth_x_m": 131.66585176527565,
+          "actual_halfwidth_y_m": 131.66585176527565,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 4
+        },
+        {
+          "nominal_halfwidth_m": 256,
+          "actual_halfwidth_x_m": 248.70216444552065,
+          "actual_halfwidth_y_m": 248.70216444552065,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 8
+        },
+        {
+          "nominal_halfwidth_m": 384,
+          "actual_halfwidth_x_m": 380.3680162107963,
+          "actual_halfwidth_y_m": 380.3680162107963,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 16
+        }
+      ],
+      "terrain_base_add_mgal": 0.40936863600585427,
+      "largest_terrain_halfwidth_m": 384,
+      "terrain_add_min_mgal": -0.02021389347774838,
+      "terrain_add_max_mgal": 0.05762597121847157,
+      "last_shell_max_mgal": 0.005074532359240158,
+      "terrain_change_coarse_2x_mgal_absmax": 0.00853931071578777,
+      "terrain_change_coarse_4x_mgal_absmax": 0.020514224522929142,
+      "terrain_change_shift_minus10cm_mgal_absmax": 0.002165193212248784,
+      "terrain_change_shift_plus10cm_mgal_absmax": 0.0022625751195627375,
+      "terrain_sensitivity_within_target": false
+    },
+    "grid2": {
+      "readings": 181,
+      "base_readings": 9,
+      "stations": 55,
+      "metadata": {
+        "Survey name": "onyxgrid2",
+        "Instrument S/N": "41422",
+        "Client": "",
+        "Operator": "student",
+        "Date": "2026/10/17",
+        "Time": "10:26:11",
+        "LONG": "106.5000000 W",
+        "LAT": "40.3000000 N",
+        "ZONE": "1",
+        "GMT DIFF.": "5.0"
+      },
+      "drift": {
+        "open_n": 4,
+        "close_n": 5,
+        "open_range_mgal": 0.0039999999999054126,
+        "close_range_mgal": 0.01499999999987267,
+        "open_median_mgal": 3928.801,
+        "close_median_mgal": 3928.941,
+        "open_time": "2026-10-17 10:53:41",
+        "close_time": "2026-10-17 16:34:01",
+        "change_mgal": 0.13999999999987267,
+        "apparent_rate_mgal_hr": 0.024681684622896258
+      },
+      "gps_minus_dem_shift_m": -13.250853831990753,
+      "gps_dem_residual_rmse_m": 0.06640641098367156,
+      "gps_dem_residual_max_m": 0.18304276758317428,
+      "base_gps_minus_aligned_dem_m": 0.017735253674800333,
+      "min_sensor_clearance_m": 0.11695723241700762,
+      "approximate_net_elevation_error_at_dem_rmse_mgal": 0.013057575196809362,
+      "coverage": [
+        {
+          "nominal_halfwidth_m": 32,
+          "actual_halfwidth_x_m": 29.259078170061255,
+          "actual_halfwidth_y_m": 29.259078170061255,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 1
+        },
+        {
+          "nominal_halfwidth_m": 64,
+          "actual_halfwidth_x_m": 58.51815634012251,
+          "actual_halfwidth_y_m": 58.51815634012251,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 2
+        },
+        {
+          "nominal_halfwidth_m": 128,
+          "actual_halfwidth_x_m": 131.66585176527565,
+          "actual_halfwidth_y_m": 131.66585176527565,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 4
+        },
+        {
+          "nominal_halfwidth_m": 256,
+          "actual_halfwidth_x_m": 248.70216444552065,
+          "actual_halfwidth_y_m": 248.70216444552065,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 8
+        },
+        {
+          "nominal_halfwidth_m": 384,
+          "actual_halfwidth_x_m": 380.3680162107963,
+          "actual_halfwidth_y_m": 380.3680162107963,
+          "native_valid_fraction": 1.0,
+          "block_pixels": 16
+        }
+      ],
+      "terrain_base_add_mgal": 0.4190907217110652,
+      "largest_terrain_halfwidth_m": 384,
+      "terrain_add_min_mgal": -0.013536828634792775,
+      "terrain_add_max_mgal": 0.0278834549259378,
+      "last_shell_max_mgal": 0.007080975015840707,
+      "terrain_change_coarse_2x_mgal_absmax": 0.01140010987216641,
+      "terrain_change_coarse_4x_mgal_absmax": 0.02784141491462698,
+      "terrain_change_shift_minus10cm_mgal_absmax": 0.0026428883918285795,
+      "terrain_change_shift_plus10cm_mgal_absmax": 0.0033462341311139565,
+      "terrain_sensitivity_within_target": false
+    }
+  }
+}

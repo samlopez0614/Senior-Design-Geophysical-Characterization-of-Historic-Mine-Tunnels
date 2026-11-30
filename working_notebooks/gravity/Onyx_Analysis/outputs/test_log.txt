@@ -1,0 +1,9 @@
+test_covariance (test_analysis.Tests.test_covariance) ... ok
+test_idw (test_analysis.Tests.test_idw) ... ok
+test_layer_split (test_analysis.Tests.test_layer_split) ... ok
+test_prism (test_analysis.Tests.test_prism) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.126s
+
+OK

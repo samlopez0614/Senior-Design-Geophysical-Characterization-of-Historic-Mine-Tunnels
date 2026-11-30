@@ -1,0 +1,5 @@
+-r requirements.txt
+harmonica==0.7.0
+choclo==0.4.0
+rasterio>=1.3.9,<2
+pyproj>=3.6,<4

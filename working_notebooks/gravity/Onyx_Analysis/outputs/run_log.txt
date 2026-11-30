@@ -1,0 +1,10 @@
+grid1                       method  n      rmse       mae  common_n  common_rmse_ugal
+A | All stations, unweighted 31 34.893095 25.305593        29         35.605367
+    B | Uncertainty-weighted 31 33.441278 24.362977        29         34.281314
+   C | Exclusion sensitivity 29 34.685336 25.244570        29         34.685336
+{'grid': 'grid1', 'best_candidate': 29, 'background_rmse_ugal': 29.976486794801552, 'tunnel_plus_background_rmse_ugal': 30.075216852809216, 'quadrature_max_difference_ugal': 1.3489653838405502e-11, 'best_delta_chi2': 8.076112488057566, 'stress_best_delta_chi2': 7.42295869425519}
+grid2                       method  n      rmse       mae  common_n  common_rmse_ugal
+A | All stations, unweighted 31 17.383968 14.150002        31         17.383968
+    B | Uncertainty-weighted 31 17.894066 14.502203        31         17.894066
+   C | Exclusion sensitivity 31 17.330234 14.126073        31         17.330234
+{'grid': 'grid2', 'best_candidate': 102, 'background_rmse_ugal': 17.036601801570757, 'tunnel_plus_background_rmse_ugal': 17.238402218091846, 'quadrature_max_difference_ugal': 1.2570389174015872e-10, 'best_delta_chi2': -3.6147928953023483, 'stress_best_delta_chi2': -2.73728308870953}

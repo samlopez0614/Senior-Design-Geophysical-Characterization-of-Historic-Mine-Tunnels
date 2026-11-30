@@ -1,0 +1,75 @@
+ grid                                                check status    max_error    tolerance
+grid1                                     raw row coverage   PASS 0.000000e+00 0.000000e+00
+grid1                                   saved row coverage   PASS 0.000000e+00 0.000000e+00
+grid1                                         raw line_raw   PASS 0.000000e+00 1.000000e-09
+grid1                                      raw station_raw   PASS 0.000000e+00 1.000000e-09
+grid1                                             raw grav   PASS 0.000000e+00 1.000000e-09
+grid1                                             raw tide   PASS 0.000000e+00 1.000000e-09
+grid1                                           timestamps   PASS 0.000000e+00 0.000000e+00
+grid1                             drift reading arithmetic   PASS 8.673617e-17 1.000000e-08
+grid1                                       station median   PASS 5.551115e-17 1.000000e-08
+grid1                                tide plus sensitivity   FAIL 1.559885e-02 1.000000e-02
+grid1                               tide minus sensitivity   FAIL 1.559885e-02 1.000000e-02
+grid1                                late base sensitivity   PASS 9.736268e-04 1.000000e-02
+grid1                           flag exclusion sensitivity   FAIL          inf 1.000000e-02
+grid1                                         gps_ground_m   PASS 0.000000e+00 1.000000e-07
+grid1                                    free_air_add_mgal   PASS 8.326673e-17 1.000000e-07
+grid1                           bouguer_slab_subtract_mgal   PASS 9.020562e-17 1.000000e-07
+grid1                                    latitude_add_mgal   PASS 9.714451e-17 1.000000e-07
+grid1                         simple_bouguer_relative_mgal   PASS 9.714451e-17 1.000000e-07
+grid1                          dem_corrected_relative_mgal   PASS 1.110223e-16 1.000000e-07
+grid1                                          projected x   FAIL 1.205230e-01 1.000000e-05
+grid1                                          projected y   FAIL 6.220202e-02 1.000000e-05
+grid1                                DEM bilinear sampling   FAIL 1.200107e-02 1.000000e-06
+grid1                                     DEM median shift   FAIL 3.137111e-04 1.000000e-06
+grid1                             terrain base subtraction   PASS 9.540979e-17 1.000000e-08
+grid1                        terrain_change_coarse_2x_mgal   PASS 8.539311e-03 1.000000e-02
+grid1                        terrain_change_coarse_4x_mgal   FAIL 2.051422e-02 1.000000e-02
+grid1                  terrain_change_shift_minus10cm_mgal   PASS 2.165193e-03 1.000000e-02
+grid1                   terrain_change_shift_plus10cm_mgal   PASS 2.262575e-03 1.000000e-02
+grid1                                outer shell increment   PASS 5.074532e-03 1.000000e-02
+grid1                     density sensitivity 2200 vs 2670   FAIL 5.868672e-02 1.000000e-02
+grid1                      field mapping and base identity REVIEW          NaN          NaN
+grid1                                  tide convention: NO REVIEW          NaN          NaN
+grid1              linear drift validity (two visits only) REVIEW          NaN          NaN
+grid1                    vertical datum and antenna height REVIEW          NaN          NaN
+grid1                                actual sensor heights REVIEW          NaN          NaN
+grid1                        host density and DEM accuracy REVIEW          NaN          NaN
+grid1 independent terrain kernel and coverage verification REVIEW          NaN          NaN
+grid2                                     raw row coverage   PASS 0.000000e+00 0.000000e+00
+grid2                                   saved row coverage   PASS 0.000000e+00 0.000000e+00
+grid2                                         raw line_raw   PASS 0.000000e+00 1.000000e-09
+grid2                                      raw station_raw   PASS 0.000000e+00 1.000000e-09
+grid2                                             raw grav   PASS 0.000000e+00 1.000000e-09
+grid2                                             raw tide   PASS 0.000000e+00 1.000000e-09
+grid2                                           timestamps   PASS 0.000000e+00 0.000000e+00
+grid2                             drift reading arithmetic   PASS 9.248245e-17 1.000000e-08
+grid2                                       station median   PASS 8.326673e-17 1.000000e-08
+grid2                                tide plus sensitivity   FAIL 1.386234e-02 1.000000e-02
+grid2                               tide minus sensitivity   FAIL 1.386234e-02 1.000000e-02
+grid2                                late base sensitivity   PASS 0.000000e+00 1.000000e-02
+grid2                           flag exclusion sensitivity   PASS 4.845739e-03 1.000000e-02
+grid2                                         gps_ground_m   PASS 0.000000e+00 1.000000e-07
+grid2                                    free_air_add_mgal   PASS 2.220446e-16 1.000000e-07
+grid2                           bouguer_slab_subtract_mgal   PASS 9.714451e-17 1.000000e-07
+grid2                                    latitude_add_mgal   PASS 9.714451e-17 1.000000e-07
+grid2                         simple_bouguer_relative_mgal   PASS 9.714451e-17 1.000000e-07
+grid2                          dem_corrected_relative_mgal   PASS 1.040834e-16 1.000000e-07
+grid2                                          projected x   FAIL 1.205475e-01 1.000000e-05
+grid2                                          projected y   FAIL 6.224725e-02 1.000000e-05
+grid2                                DEM bilinear sampling   FAIL 2.072485e-02 1.000000e-06
+grid2                                     DEM median shift   FAIL 7.944023e-03 1.000000e-06
+grid2                             terrain base subtraction   PASS 1.301043e-16 1.000000e-08
+grid2                        terrain_change_coarse_2x_mgal   FAIL 1.140011e-02 1.000000e-02
+grid2                        terrain_change_coarse_4x_mgal   FAIL 2.784141e-02 1.000000e-02
+grid2                  terrain_change_shift_minus10cm_mgal   PASS 2.642888e-03 1.000000e-02
+grid2                   terrain_change_shift_plus10cm_mgal   PASS 3.346234e-03 1.000000e-02
+grid2                                outer shell increment   PASS 7.080975e-03 1.000000e-02
+grid2                     density sensitivity 2200 vs 2670   FAIL 7.244650e-02 1.000000e-02
+grid2                      field mapping and base identity REVIEW          NaN          NaN
+grid2                             tide convention: UNKNOWN REVIEW          NaN          NaN
+grid2              linear drift validity (two visits only) REVIEW          NaN          NaN
+grid2                    vertical datum and antenna height REVIEW          NaN          NaN
+grid2                                actual sensor heights REVIEW          NaN          NaN
+grid2                        host density and DEM accuracy REVIEW          NaN          NaN
+grid2 independent terrain kernel and coverage verification REVIEW          NaN          NaN

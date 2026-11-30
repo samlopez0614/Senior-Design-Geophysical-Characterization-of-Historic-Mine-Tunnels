@@ -1,0 +1,11 @@
+scenario,best_candidate,best_depth_m,best_delta_chi2
+baseline,496,10.0,-6.085580998248486
+tide_sign_-1,496,10.0,-7.004288566743931
+tide_sign_1,480,10.0,-5.161987610354838
+density_2100,496,10.0,-6.127119137245609
+density_2700,496,10.0,-6.083394780406532
+terrain_change_coarse_2x_mgal,496,10.0,-5.824972522057207
+terrain_change_coarse_4x_mgal,496,10.0,-5.152616590652502
+terrain_change_shift_minus10cm_mgal,496,10.0,-6.017890910092837
+terrain_change_shift_plus10cm_mgal,496,10.0,-6.150749324902573
+outer_shell,496,10.0,-6.081120754479502
